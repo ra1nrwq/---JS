@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Flatiron Store</title>
+</head>
+<body>
+  <h1>Flatiron Store</h1>
+
+  <label for="item-select">Выберите товар:</label>
+  <select id="item-select">
+    <option value="яблоко">яблоко</option>
+    <option value="банан">банан</option>
+    <option value="апельсин">апельсин</option>
+  </select>
+
+  <div id="item-details">
+    <div id="item-name"></div>
+    <img id="item-image" src="" alt="">
+    <p>Цена: $<span id="item-price"></span></p>
+    <p>В корзине: <span id="item-number-in-cart">0</span></p>
+  </div>
+
+  <button id="add-to-cart">Добавить в корзину</button>
+
+  <h2 id="cart-message"></h2>
+  <ul id="cart-list"></ul>
+  <h2 id="total-price-message"></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
